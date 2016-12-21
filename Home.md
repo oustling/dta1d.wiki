@@ -6,4 +6,4 @@
 
 [Rotated stripe compared with measurements](https://drive.google.com/open?id=0B6AmBsyOQTwHR19WenBmc2hkeDA)
 
-[And here is GapTest, seven 1cm wide gaps measured together. The file was imported from OmniProImrt. We check the width of each gap at 80% of its maximum height.(https://drive.google.com/open?id=0B6AmBsyOQTwHR1F1N2ZFM3FDRGM)
+[And here is GapTest, seven 1cm wide gaps measured together. The file was imported from OmniProImrt. We check the width of each gap at 80% of its maximum height.](https://drive.google.com/open?id=0B6AmBsyOQTwHR1F1N2ZFM3FDRGM)
