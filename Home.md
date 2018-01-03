@@ -1,4 +1,4 @@
-[Here are two 10cm profiles compared.](https://drive.google.com/open?id=1BFFNjwSDOaAC_hQ0TrC6gmmpPn5WhOoo)![](https://drive.google.com/open?id=1BFFNjwSDOaAC_hQ0TrC6gmmpPn5WhOoo)
+[Something easy for the beginning. Here are two 10cm profiles compared.](https://drive.google.com/open?id=1BFFNjwSDOaAC_hQ0TrC6gmmpPn5WhOoo)![](https://drive.google.com/open?id=1BFFNjwSDOaAC_hQ0TrC6gmmpPn5WhOoo)
 
 [And here 5cm profiles that do not exactly match](https://drive.google.com/open?id=1SFnDwyoyM8JO_Io4u7_QgyVSmvng36GM)
 
