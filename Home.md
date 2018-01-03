@@ -8,6 +8,6 @@
 
 [Rotated stripe compared with measurements](https://drive.google.com/open?id=0B6AmBsyOQTwHR19WenBmc2hkeDA)
 
-[Here is GapTest, seven 1cm wide gaps measured together. The file was imported from OmniProImrt. We check the width of each gap at 80% of its maximum height.](https://drive.google.com/open?id=0B6AmBsyOQTwHR1F1N2ZFM3FDRGM)
+[Here is GapTest, seven 1cm wide gaps measured together. The file was imported from OmniProImrt. We check the width of each gap at 80% of the maximum height.](https://drive.google.com/open?id=0B6AmBsyOQTwHR1F1N2ZFM3FDRGM)
 
 [Another theory testing. The upper one is theoretical shape of profile received with gantry rotation from 30 to 60 degrees. The other is the real life measurement.](https://drive.google.com/open?id=1UO03cCnV0O2DsNT_lL3X5ldg8pQzbub6)
